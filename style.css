@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.card {
+		width:500px;
+		height: fit-content;
+		background-color: aliceblue;
+		margin: 20px;
+		padding: 40px;
+		border: solid 2px navy;
+	}
+
+	.border {
+		border-radius: 20px;
+	}
+
+	.icone1 {
+		width: 100px;
+		height: 100px;
+		background-image: url('https://cdn-icons-png.flaticon.com/512/706/706830.png');
+		background-size: cover;
+	}
+
+	.icone2 {
+		width: 100px;
+		height: 100px;
+		background-image: url('https://cdn-icons-png.flaticon.com/256/3681/3681928.png');
+		background-size: cover;
+	}
+
+	.title {
+		font-size: 30px;
+		margin-top: 20px;
+		color: black;
+	}
+
+	.fonte {
+		font-family: Roboto;
+	}
+
+	.main_color {
+		color: navy;
+	}
+
+	p {
+		font-size: 15px;
+		font-style: italic;
+	}
